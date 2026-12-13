@@ -52,8 +52,6 @@ Aplicar los conocimientos de lógica de programación mediante el desarrollo de 
 
 ```python main.py```
 
-Nota: El nombre del archivo ejecutado debe coincidir con el archivo principal disponible en el repositorio.
-
 **Reglas del juego**
 
 -El objetivo es completar tres rondas válidas.
@@ -128,8 +126,6 @@ Piedra-Papel-o-Tijera/
 ├── explicación_codigo vscode_.mp4
 ├── explicación_creacion del repositorio github.mp4
 ```
-
-Nota: los nombres de los archivos y carpetas deben coincidir con los que realmente se encuentren en el repositorio.
 
 **Resultados**
 
