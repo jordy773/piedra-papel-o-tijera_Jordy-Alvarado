@@ -113,6 +113,9 @@ Nota: El nombre del archivo ejecutado debe coincidir con el archivo principal di
 
 **Estructura del proyecto**
 ```
+Piedra-Papel-o-Tijera finalizado/
+│
+ ├── main.py
 Piedra-Papel-o-Tijera/
 │
  ├── main.py
