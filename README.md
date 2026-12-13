@@ -120,7 +120,9 @@ Piedra-Papel-o-Tijera/
 │
  ├── main.py
 ├── LICENSE
+├── Proyecto Integrador - Piedra, Papel o Tijera.pptx
 ├── README.md
+├──Video demostrativo del funcionamiento del software.mp4
 ├── diagrama_de_flujo piedra papel orijera.rap
 ├── explicacion-diagrams de flujo_.mp4
 ├── explicación_codigo vscode_.mp4
